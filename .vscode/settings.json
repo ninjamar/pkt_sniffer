@@ -1,0 +1,12 @@
+{
+    "files.associations": {
+        "*.nm": "lisp",
+        "hosts": "plaintext",
+        "/Users/nathirmal787882/Desktop/coding/legendibr/site/**/*.html": "jinja-html",
+        "*.plist": "xml",
+        "*.txt": "plaintext",
+        "types.h": "c",
+        "socket.h": "c",
+        "if.h": "c"
+    }
+}
