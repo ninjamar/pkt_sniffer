@@ -7,6 +7,12 @@
         "*.txt": "plaintext",
         "types.h": "c",
         "socket.h": "c",
-        "if.h": "c"
+        "if.h": "c",
+        "bpf.h": "c",
+        "unistd.h": "c",
+        "ioctl.h": "c",
+        "string.h": "c",
+        "stdlib.h": "c",
+        "ethernet.h": "c"
     }
 }
